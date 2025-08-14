@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIRIUM — Pump Demon Apparel</title>
+  <meta name="description" content="VIRIUM — forged for the relentless. Gym streetwear that bleeds iron." />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/images/hero.svg" as="image">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="VIRIUM Home">
+      <img src="assets/images/logo.svg" alt="VIRIUM logo" width="140" height="32" />
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only">Toggle Menu</span>
+        ☰
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="cart-link" href="#cart" id="cartLink">Cart (<span id="cartCount">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" role="img" aria-label="Forged metal backdrop with heat glow"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <h1 class="hero__title">PUMP DEMON</h1>
+        <p class="hero__subtitle">Forged for the relentless. Built for the bloodline that bleeds iron.</p>
+        <a href="#shop" class="btn btn--primary">Shop the Drop</a>
+      </div>
+    </section>
+
+    <section class="badges container" aria-label="Brand pillars">
+      <div class="badge">
+        <span class="badge__icon">⛓️</span>
+        <span class="badge__text">Chain-Tough Stitching</span>
+      </div>
+      <div class="badge">
+        <span class="badge__icon">🔥</span>
+        <span class="badge__text">Heat-Tested Prints</span>
+      </div>
+      <div class="badge">
+        <span class="badge__icon">🏋️</span>
+        <span class="badge__text">Gym-Grade Fabrics</span>
+      </div>
+    </section>
+
+    <section id="shop" class="shop container">
+      <div class="section-head">
+        <h2>Featured Drops</h2>
+        <a class="link" href="#" id="viewAll">View all</a>
+      </div>
+
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="about" class="about container">
+      <div class="about__grid">
+        <div>
+          <h2>About VIRIUM</h2>
+          <p>VIRIUM is a street-strength gym label born for the grind. Our signature “Pump Demon” line blends Roman steel aesthetics with modern performance cuts — built to move iron and turn heads.</p>
+          <ul class="ticks">
+            <li>Durable, heavyweight cotton blends</li>
+            <li>No-bleed, high-density ink & heat-set transfers</li>
+            <li>Cut for mobility: raglan sleeves & drop hems</li>
+          </ul>
+        </div>
+        <img src="assets/images/about-tee.svg" alt="VIRIUM tee mockup" class="about__img" />
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>For wholesale, collaborations, or sizing questions, hit us up.</p>
+      <form class="form" action="https://formspree.io/f/your-id" method="POST">
+        <div class="form__row">
+          <label>
+            <span>Name</span>
+            <input name="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <dialog id="productModal" class="modal">
+    <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal__inner" id="modalInner"><!-- Populated by JS --></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <img src="assets/images/logo.svg" alt="VIRIUM" width="120" height="28" />
+        <p class="muted">© 2025 VIRIUM. All Rights Reserved.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

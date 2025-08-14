@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "title": "Oversized T-Shirt",
+    "category": "Tops",
+    "color": "Onyx",
+    "price": 29.99,
+    "image": "assets/images/products/oversized-t-shirt-onyx-front.png",
+    "backImage": "assets/images/products/oversized-t-shirt-onyx-back.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Oversized T-Shirt",
+    "category": "Tops",
+    "color": "Bone",
+    "price": 29.99,
+    "image": "assets/images/products/oversized-t-shirt-bone-front.png",
+    "backImage": "assets/images/products/oversized-t-shirt-bone-back.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Sweatshirt",
+    "category": "Outerwear",
+    "color": "Onyx",
+    "price": 49.99,
+    "image": "assets/images/products/sweatshirt-onyx-front.png",
+    "backImage": "assets/images/products/sweatshirt-onyx-back.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Oversized Sweatshirt",
+    "category": "Outerwear",
+    "color": "Bone",
+    "price": 59.99,
+    "image": "assets/images/products/oversized-sweatshirt-bone-front.png",
+    "backImage": "assets/images/products/oversized-sweatshirt-bone-back.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Sweat Pants",
+    "category": "Bottoms",
+    "color": "Onyx",
+    "price": 44.99,
+    "image": "assets/images/products/sweat-pants-onyx-front.png",
+    "backImage": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Shorts",
+    "category": "Bottoms",
+    "color": "Onyx",
+    "price": 24.99,
+    "image": "assets/images/products/shorts-onyx-front.png",
+    "backImage": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tank Top",
+    "category": "Tops",
+    "color": "Onyx",
+    "price": 19.99,
+    "image": "assets/images/products/tank-top-onyx-front.png",
+    "backImage": "assets/images/products/tank-top-onyx-back.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Crop Top",
+    "category": "Tops",
+    "color": "Bone",
+    "price": 24.99,
+    "image": "assets/images/products/crop-top-bone-front.png",
+    "backImage": "assets/images/products/crop-top-bone-back.png",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Socks",
+    "category": "Accessories",
+    "color": "Bone",
+    "price": 9.99,
+    "image": "assets/images/products/socks-bone-front.png",
+    "backImage": null,
+    "sizes": [
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Hat",
+    "category": "Accessories",
+    "color": "Onyx",
+    "price": 19.99,
+    "image": "assets/images/products/hat-onyx-front.png",
+    "backImage": null,
+    "sizes": [
+      "OSFM"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Gloves",
+    "category": "Accessories",
+    "color": "Onyx",
+    "price": 16.99,
+    "image": "assets/images/products/gloves-onyx-front.png",
+    "backImage": null,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  }
+]
